@@ -1,0 +1,6 @@
+{
+  "name": "ذكاء الطرق والجسور",
+  "description": "منصة تعليمية مبتكرة لمهندسي الطرق والجسور لاحتراف استخدام Google AI Studio وتطوير تطبيقات الذكاء الاصطناعي للبنية التحتية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
